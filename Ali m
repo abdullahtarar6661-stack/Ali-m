@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali's Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #27ae60;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to Ali's Website</h1>
+    <p>Your source of information</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="about">
+        <h2>About Ali</h2>
+        <p>This website is created by Ali. Here you can find useful information and updates.</p>
+    </div>
+
+    <div class="card">
+        <h2>Services</h2>
+        <ul>
+            <li>Web Development</li>
+            <li>IT Guidance</li>
+            <li>Student Help</li>
+        </ul>
+    </div>
+
+    <div class="card" id="contact">
+        <h2>Contact Ali</h2>
+        <p>For more information, contact Ali:</p>
+        <p>Email: ali@example.com</p>
+        <p>Phone: +92 300 1234567</p>
+
+        <button onclick="contactAlert()">Contact Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Ali. All Rights Reserved.</p>
+</footer>
+
+<script>
+function contactAlert() {
+    alert("Contact Ali for more information!");
+}
+</script>
+
+</body>
+</html>
